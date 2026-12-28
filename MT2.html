@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>ShopSmart</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+       {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f7fb;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            border: 3px solid #244968;
+            border-radius: 12px;
+            overflow: hidden;
+            background: white;
+        }
+        header {
+            background: #102f53;
+            color: white;
+            padding: 12px;
+            border-radius: 8px;
+        }
+        header h2 {
+            font-size: 20px;
+        }
+        .tagline {
+            font-size: 11px;
+            color: #666;
+            padding: 7px 15px;
+        }
+        .topbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #183653;
+            color: white;
+            padding: 10px 20px;
+        }
+        .topbar h3 {
+            font-size: 16px;
+        }
+
+        .topbar input {
+            width: 38%;
+            padding: 9px;
+            border: none;
+            border-radius: 5px;
+            font-size: 11px;
+        }
+        .topbar span {
+            font-size: 11px;
+        }
+        nav {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+            background: #24547e;
+            padding: 12px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 12px;
+            font-weight: bold;
+        }
+        nav a:hover {
+            color: #ffcc00;
+        }
+        .hero {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #dceaf6;
+            padding: 35px 55px;
+            min-height: 220px;
+        }
+        .content h1 {
+            color: #173f66;
+            font-size: 28px;
+            line-height: 1.2;
+            margin-bottom: 8px;
+        }
+        .content p {
+            color: #555;
+            font-size: 11px;
+            margin-bottom: 12px;
+        }
+        button {
+            background: #e9ad00;
+            color: white;
+            border: none;
+            padding: 10px 18px;
+            border-radius: 5px;
+            font-size: 11px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #c58e00;
+        }
+        .bags {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+        }
+        .bag {
+            width: 65px;
+            height: 95px;
+            border-radius: 9px;
+            position: relative;
+        }
+        .bag::before {
+            content: "";
+            position: absolute;
+            width: 22px;
+            height: 28px;
+            border: 3px solid #304b60;
+            border-bottom: none;
+            border-radius: 15px 15px 0 0;
+            top: -22px;
+            left: 21px;
+        }
+        .yellow {
+            background: #e8a326;
+        }
+        .blue {
+            background: #2798b8;
+            height: 110px;
+        }
+        .orange {
+            background: #e66b4e;
+            height: 85px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h2>ShopSmart</h2>
+        </header>
+        <p class="tagline">A responsive online shopping navigation layout.</p>
+        <div class="topbar">
+            <h3>ShopSmart</h3>
+            <input type="text" placeholder="Search products...">
+            <span>Cart</span>
+        </div>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Products</a>
+            <a href="#">Categories</a>
+            <a href="#">About Us</a>
+            <a href="#">Contact Us</a>
+        </nav>
+        <section class="hero">
+            <div class="content">
+                <h1>Shop Smart.<br>Live Better.</h1>
+                <p>Discover products for everyday life.</p>
+                <button>Shop Now</button>
+            </div>
+
+            <div class="bags">
+                <div class="bag yellow"></div>
+                <div class="bag blue"></div>
+                <div class="bag orange"></div>
+            </div>
+        </section>
+    </div>
+</body>
+
+</html>
